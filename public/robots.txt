@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://songtiles.creativeranges.org/sitemap.xml
